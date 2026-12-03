@@ -1,0 +1,5 @@
+25 claims, judges disha and varsha
+agreement: 17/25 (68%), Cohen's kappa 0.49
+disha: yes 15, partly 4, no 6
+varsha: yes 11, partly 10, no 4
+claims both judges marked relevant: 10/25
